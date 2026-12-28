@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 250" width="1120" height="250" role="img" aria-labelledby="title desc">
+  <title id="title">Ronak Kumar Singh</title>
+  <desc id="desc">Full-stack developer for web and mobile. A phone connects to a laptop and a database.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#0a1426"/><stop offset="1" stop-color="#101c38"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#4463d4" stop-opacity=".36"/><stop offset="1" stop-color="#1d4276" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".4"/><stop offset=".68" stop-color="white"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0L80 32M80 0L0 32" fill="none" stroke="#698ddd" stroke-opacity=".21"/>
+      <circle cx="40" cy="16" r="1.8" fill="#8ebfff" opacity=".45"/>
+    </pattern>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#8091ec"/><stop offset=".6" stop-color="#354e9d"/><stop offset="1" stop-color="#213466"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".3" y1="0" x2=".7" y2="1">
+      <stop stop-color="#1a3060"/><stop offset="1" stop-color="#080f22"/>
+    </linearGradient>
+    <linearGradient id="drum">
+      <stop stop-color="#28c9b2"/><stop offset=".22" stop-color="#188a9d"/><stop offset=".68" stop-color="#183965"/><stop offset="1" stop-color="#0b203f"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#a8fcee"/><stop offset="1" stop-color="#28b9ba"/>
+    </linearGradient>
+    <mask id="grid-mask"><path fill="url(#fade)" d="M0 0H1120V250H0Z"/></mask>
+    <clipPath id="frame"><rect width="1120" height="250" rx="22"/></clipPath>
+    <path id="spark" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10"/>
+    <g id="disk">
+      <path d="M-40 0V16A40 14 0 0 0 40 16V0" fill="url(#drum)" stroke="#4bd8ce" stroke-width="1.6"/>
+      <ellipse rx="40" ry="14" fill="url(#lid)" stroke="#aefff1" stroke-width="1.5"/>
+      <path d="M-33 12v5m5 -3v5m5 -3v5" stroke="#9fffe9" stroke-width="2" opacity=".8"/>
+      <circle cx="27" cy="15" r="2.3" fill="#74ffdc"/>
+    </g>
+    <pattern id="keys" width="12" height="9" patternUnits="userSpaceOnUse">
+      <rect width="10" height="7" rx="1.8" fill="#0b1733" stroke="#9caffb" stroke-width=".6"/>
+    </pattern>
+    <g id="signal">
+      <circle r="10" fill="#59ffdf" opacity=".2"/>
+      <circle r="5.5" fill="#5dfad8"/>
+      <circle r="3.1" fill="white"/>
+    </g>
+    <style>
+      @media (max-width: 540px) {
+        .role { font-size: 42px }
+        .platforms { display: none }
+      }
+      .packet { opacity: 0 }
+      @media (prefers-reduced-motion: no-preference) {
+        .packet { animation: send 2s linear 2 }
+        .reply { animation-delay: 1s }
+      }
+      @keyframes send {
+        0% { opacity: 0; transform: translate(0, 0) }
+        5%, 45% { opacity: 1 }
+        25% { transform: translate(48px, 0) }
+        50%, 100% { opacity: 0; transform: translate(48px, -48px) }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1120V250H0Z"/>
+    <ellipse cx="860" cy="138" rx="390" ry="250" fill="url(#haze)"/>
+    <path fill="url(#grid)" mask="url(#grid-mask)" d="M0 0H1120V250H0Z"/>
+
+    <!-- Wordmark -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="47" y="126" font-size="61" font-weight="700" letter-spacing="-1.2" word-spacing="2" fill="#f3f7ff" textLength="556" lengthAdjust="spacingAndGlyphs">Ronak Kumar Singh</text>
+      <g fill="none" stroke="#6cf2cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M52 156l10 9 -10 9m15 0h13"/>
+      </g>
+      <text class="role" x="97" y="175" font-size="30" font-weight="500" letter-spacing="-.4" fill="#aeccf7">Full-stack developer<tspan class="platforms"> <tspan fill="#6cf2cf">·</tspan> Web &amp; mobile</tspan></text>
+    </g>
+
+    <!-- Network traces on the isometric grid -->
+    <g fill="#60eccf" stroke="#58dccf" stroke-width="2.5" stroke-linejoin="round">
+      <path fill="none" d="M702 193l48 19.2 48-19.2M977 171l48 19.2 48-19.2v-46l-56-22.4"/>
+      <circle cx="750" cy="212.2" r="3"/><circle cx="1025" cy="190.2" r="3"/>
+      <circle cx="1073" cy="171" r="3"/>
+    </g>
+    <g transform="matrix(1 .4 -1 .4 702 193)"><use class="packet" xlink:href="#signal"/></g>
+    <g transform="matrix(1 .4 -1 .4 977 171)"><use class="packet reply" xlink:href="#signal"/></g>
+
+    <!-- Database -->
+    <ellipse cx="1017" cy="113" rx="48" ry="17" fill="#07132a" opacity=".65"/>
+    <use xlink:href="#disk" x="1017" y="86"/>
+    <use xlink:href="#disk" x="1017" y="64"/>
+    <use xlink:href="#disk" x="1017" y="42"/>
+    <ellipse cx="1017" cy="42" rx="29" ry="9" fill="none" stroke="#d0fff5" stroke-width="1.3" opacity=".7"/>
+
+    <!-- Laptop display -->
+    <path d="M749 187l183-71 100 48-183 70Z" fill="#071129" opacity=".6"/>
+    <g transform="matrix(1 -.38 .15 1 752 81)">
+      <rect x="-5" y="-2" width="168" height="101" rx="7" fill="url(#metal)" stroke="#96a9ff" stroke-width="1.6"/>
+      <rect width="166" height="99" rx="7" fill="#0b1029" stroke="#9fc2ff" stroke-width="2"/>
+      <rect x="6" y="6" width="154" height="86" rx="3" fill="url(#glass)" stroke="#395492"/>
+      <g fill="#6992ea">
+        <circle cx="14" cy="13" r="2" fill="#ff9c93"/><circle cx="21" cy="13" r="2" fill="#ffda92"/><circle cx="28" cy="13" r="2" fill="#55f5cb"/>
+        <path d="M7 20h152M30 20v72" stroke="#344b7c"/>
+        <path d="M14 29h9m-9 8h7m-7 8h10m-10 8h5m-5 8h8" stroke="#5875a9" stroke-width="3"/>
+      </g>
+      <g fill="none" stroke-width="4" stroke-linecap="round">
+        <path d="M40 30h15m-5 10h20m-20 20h29m-39 20h7" stroke="#b29cf8"/>
+        <path d="M63 30h31m-14 10h47m-68 10h21m8 10h22m-59 10h11" stroke="#64efd1"/>
+        <path d="M102 30h12M88 50h41m-61 20h29" stroke="#8baaff"/>
+        <path d="M139 50h6m-26 10h11" stroke="#ffbf99"/>
+      </g>
+      <path d="M55 76v8" stroke="#88ffde" stroke-width="2"/>
+    </g>
+    <!-- Keyboard and trackpad -->
+    <path d="M767 179v7l87 41 165-63v-7" fill="#304682" stroke="#738de4" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M854 227l165-63v-7l-165 63Z" fill="#182d63"/>
+    <g transform="matrix(1 -.38 .94 .45 767 179)">
+      <rect width="166" height="92" rx="4" fill="url(#metal)" stroke="#b3c4ff" stroke-width="2"/>
+      <rect x="11" y="8" width="145" height="46" rx="3" fill="url(#keys)" stroke="#283869" stroke-width="1.5"/>
+      <rect x="48" y="45" width="66" height="7" rx="1.8" fill="#101e43"/>
+      <rect x="56" y="60" width="54" height="25" rx="3" fill="#253e7e" stroke="#9cb1fa" stroke-width="1.4"/>
+    </g>
+    <path d="M876 216l14-5" stroke="#65efd0" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Mobile client -->
+    <path d="M635 193l66 27 26-11-66-27Z" fill="#09172c" opacity=".7"/>
+    <g transform="matrix(1 .38 .07 1 640 82)">
+      <rect x="5" y="-3" width="61" height="109" rx="9" fill="url(#metal)" stroke="#c1cdff" stroke-width="1.6"/>
+      <rect width="61" height="109" rx="9" fill="#0d1933" stroke="#92a6ee" stroke-width="2"/>
+      <rect x="5" y="5" width="51" height="99" rx="6" fill="url(#glass)" stroke="#334f88"/>
+      <rect x="22" y="7" width="17" height="4" rx="2" fill="#091226"/>
+      <rect x="10" y="18" width="41" height="34" rx="4" fill="#204d63"/>
+      <path d="M13 44l9-10 6 4 6-12 6 6 8-10" fill="none" stroke="#70f7d5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13 61h22m-22 7h33m-33 7h23" stroke="#90aafa" stroke-width="3" stroke-linecap="round"/>
+      <rect x="11" y="83" width="39" height="9" rx="4" fill="#71efd1"/>
+      <path d="M24 100h13" stroke="#c5d0fb" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g fill="#91ffe4">
+      <use xlink:href="#spark" x="691" y="46"/>
+      <use xlink:href="#spark" x="954" y="69"/>
+      <use xlink:href="#spark" x="1060" y="209"/>
+      <use xlink:href="#spark" transform="translate(1086 86) scale(.6)" fill="#c1ccff"/>
+      <use xlink:href="#spark" transform="translate(739 132) scale(.6)" fill="#c1ccff"/>
+      <use xlink:href="#spark" transform="translate(614 185) scale(.65)" fill="#c1ccff"/>
+    </g>
+  </g>
+</svg>
