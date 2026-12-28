@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 186" width="420" height="186" role="img" aria-labelledby="title desc">
+  <title id="title">System Design Visualizer</title>
+  <desc id="desc">30 interactive lessons. Next.js · TypeScript.</desc>
+  <defs>
+    <linearGradient id="bg" x1=".15" y1=".9" x2="1" y2="0">
+      <stop stop-color="#0d2041"/><stop offset="1" stop-color="#1c4084"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.2" fill="#9dd5ff" opacity=".18"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif }
+      .compact { display: none }
+      .art { transform: translate(249px, 30px) }
+      @media (max-width: 285px) {
+        .wide { display: none }
+        .compact { display: block }
+        .art { transform: translate(155px, 6px) scale(.78) }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="2" width="418" height="182" rx="17" fill="url(#bg)"/>
+  <g class="wide">
+    <rect x="243" y="10" width="167" height="165" rx="16" fill="url(#dots)"/>
+    <text x="22" y="76" fill="#fafbff" font-size="28" font-weight="700" letter-spacing="-.9"><tspan x="22" y="48">System Design</tspan><tspan x="22" dy="29">Visualizer</tspan></text>
+    <text x="22" y="105" fill="#e0e6f1" font-size="17.5">30 interactive lessons</text>
+    <text x="22" y="155" fill="#9dd5ff" font-size="15.5" font-weight="600">Next.js · TypeScript</text>
+  </g>
+  <g class="compact">
+    <rect x="10" y="10" width="400" height="115" rx="10" fill="url(#dots)"/>
+    <text x="210" y="156" fill="#fff" font-size="30" font-weight="650" letter-spacing="-.7" text-anchor="middle">System Design Visualizer</text>
+  </g>
+  <g fill="none" stroke="#9dd5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+    <path d="M383 36l14-14m-13 0h13v13"/>
+  </g>
+  <g class="art" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Three network endpoints and their routes -->
+    <g stroke="#8ebaff" fill="none" stroke-width="3">
+      <path d="m39 77-22-11V51l49-24 57 28v29l-12 6"/>
+      <path d="m36 92 47 23 32-16M69 67V51m0 16-28 14m28-14 36 18"/>
+    </g>
+    <circle cx="69" cy="67" r="7" fill="#d7fffb" stroke="#5e90ed" stroke-width="3"/>
+    <circle cx="68" cy="108" r="4" fill="#bbf5ff"/>
+    <circle cx="17" cy="60" r="4" fill="#bbf5ff"/>
+    <defs><g id="host">
+      <path d="M0-25 29-12V12L0 26-29 12v-24Z" fill="#3168c9" stroke="#a1c9ff" stroke-width="2"/>
+      <path d="M-28-12 0 2V25L-28 12Z" fill="#6d9ef6"/>
+      <path d="m0-25 29 13L0 2-29-12Z" fill="#bedfff" stroke="#e5f5ff" stroke-width="1.6"/>
+      <path d="m7 9 14-7" stroke="#89ffff" stroke-width="3.6"/>
+      <circle cx="-9" cy="10" r="2.4" fill="#edffff"/>
+    </g></defs>
+    <use xlink:href="#host" transform="translate(69 32)"/>
+    <use xlink:href="#host" transform="translate(33 91)"/>
+    <use xlink:href="#host" transform="translate(106 97)"/>
+    <path d="M16 19v12m-6-6h12m95-13v9m-4.5-4.5h9" stroke="#a9eaff" stroke-width="2.6"/>
+  </g>
+</svg>

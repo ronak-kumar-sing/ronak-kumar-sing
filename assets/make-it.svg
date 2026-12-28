@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 186" width="420" height="186" role="img" aria-labelledby="title desc">
+  <title id="title">Make-it</title>
+  <desc id="desc">Study planner and timer. React Native · Expo.</desc>
+  <defs>
+    <linearGradient id="bg" x1=".15" y1=".9" x2="1" y2="0">
+      <stop stop-color="#321b24"/><stop offset="1" stop-color="#753d34"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.2" fill="#ffc08e" opacity=".18"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif }
+      .compact { display: none }
+      .art { transform: translate(249px, 30px) }
+      @media (max-width: 285px) {
+        .wide { display: none }
+        .compact { display: block }
+        .art { transform: translate(155px, 6px) scale(.78) }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="2" width="418" height="182" rx="17" fill="url(#bg)"/>
+  <g class="wide">
+    <rect x="243" y="10" width="167" height="165" rx="16" fill="url(#dots)"/>
+    <text x="22" y="76" fill="#fafbff" font-size="28" font-weight="700" letter-spacing="-.9">Make-it</text>
+    <text x="22" y="105" fill="#e0e6f1" font-size="17.5">Study planner and timer</text>
+    <text x="22" y="155" fill="#ffc08e" font-size="15.5" font-weight="600">React Native · Expo</text>
+  </g>
+  <g class="compact">
+    <rect x="10" y="10" width="400" height="115" rx="10" fill="url(#dots)"/>
+    <text x="210" y="156" fill="#fff" font-size="35" font-weight="650" letter-spacing="-.7" text-anchor="middle">Make-it</text>
+  </g>
+  <g fill="none" stroke="#ffc08e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+    <path d="M383 36l14-14m-13 0h13v13"/>
+  </g>
+  <g class="art" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Study notebooks -->
+    <g transform="rotate(-8 68 108)">
+      <rect x="14" y="107" width="111" height="22" rx="8" fill="#995338" stroke="#ffb68b" stroke-width="2"/>
+      <path d="M29 112h95v12H29q-8-6 0-12Z" fill="#ffdfbe"/>
+      <path d="M41 118h80" stroke="#d98e67" stroke-width="1.6"/>
+      <path d="M45 117h13v19l-7-5-6 5Z" fill="#e06354"/>
+      <rect x="5" y="85" width="108" height="22" rx="8" fill="#ee8862" stroke="#ffbb91" stroke-width="2"/>
+      <path d="M16 90h97v12H16q-8-6 0-12Z" fill="#fff1d4"/>
+    </g>
+    <!-- Focus timer -->
+    <path d="M72 11v14m34 10 10-10" stroke="#cb7754" stroke-width="9"/>
+    <path d="M62 9h20m29 12 9 9" stroke="#ffd098" stroke-width="8"/>
+    <circle cx="72" cy="61" r="43" fill="#bd5942" stroke="#ffc795" stroke-width="2.5"/>
+    <circle cx="72" cy="59" r="40" fill="#ff9668"/>
+    <circle cx="72" cy="59" r="33" fill="#322437" stroke="#fddcaf" stroke-width="2"/>
+    <path d="M72 59V33a26 26 0 0 1 18 45Z" fill="#ffb174"/>
+    <path d="M72 35v-4m-28 28h4m24 24v4m28-28h-4" stroke="#ffedda" stroke-width="3"/>
+    <path d="m59 67 13-8 14-16" stroke="#fff0cf" fill="none" stroke-width="4"/>
+    <circle cx="72" cy="59" r="4.5" fill="#fff"/>
+    <path d="M14 31v14m-7-7h14m108 26v10m-5-5h10" stroke="#ffd4a0" stroke-width="2.6"/>
+  </g>
+</svg>
