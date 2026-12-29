@@ -1,4 +1,4 @@
-[<img src="assets/ronak.svg" width="100%" alt="Ronak Kumar Singh — Full-stack developer for web and mobile">](https://profile-gamma-henna-24.vercel.app/)
+[<img src="assets/masthead.svg" width="100%" alt="Ronak Kumar Singh — Full-stack developer">](https://profile-gamma-henna-24.vercel.app/)
 
 <p align="center">
   <a href="https://profile-gamma-henna-24.vercel.app/">Portfolio</a> ·
@@ -7,40 +7,35 @@
   <a href="mailto:ronakkumar20062006@gmail.com">Email</a>
 </p>
 
-👋 I’m Ronak, a computer science student at **Lovely Professional University**. I build web and mobile apps with **TypeScript**. My [interactive system design lessons](https://visual-learning-eight.vercel.app/system-design) show what happens after you tap a button.
+I study computer science at **Lovely Professional University** in Punjab, India. I build web and mobile applications with TypeScript, Next.js and React Native. During my internship at **Runfly**, I helped ship two mobile apps.
 
-- I helped ship **two React Native apps** as an intern at **Runfly**.
-- I led a team of four to **second place at IIITM Gwalior’s hackathon**. We built [Student Nest](https://student-nest.live/rooms) in 48 hours.
+## Selected work
 
-## Featured projects
+### [Student Nest](https://github.com/ronak-kumar-sing/student-nest-frontend)
 
-<p align="center">
-  <a href="https://github.com/ronak-kumar-sing/visual-learning"><img src="assets/visual-learning.svg" width="49%" alt="System Design Visualizer — 30 interactive lessons in Next.js and TypeScript"></a>
-  <a href="https://github.com/ronak-kumar-sing/student-nest-frontend"><img src="assets/student-nest.svg" width="49%" alt="Student Nest — find rooms near campus with Next.js and React Native"></a>
-  <br>
-  <a href="https://github.com/ronak-kumar-sing/FreelanceGuard"><img src="assets/freelanceguard.svg" width="49%" alt="FreelanceGuard — AI contract prototype with FastAPI and PostgreSQL"></a>
-  <a href="https://github.com/ronak-kumar-sing/Make-it-app"><img src="assets/make-it.svg" width="49%" alt="Make-it — study planner and focus timer in React Native and Expo"></a>
-</p>
+Students can find rooms near campus and contact owners directly. The [map](https://github.com/ronak-kumar-sing/student-nest-frontend/blob/main/src/components/rooms/room-map.tsx) shows an approximate location until the owner shares the address. I led the four-person team that built the first version in 48 hours. We placed **second at IIITM Gwalior’s hackathon**.
+
+[Browse rooms](https://student-nest.live/rooms) · [Mobile app](https://github.com/ronak-kumar-sing/student-nest-mobile)
+
+### [System Design Visualizer](https://github.com/ronak-kumar-sing/visual-learning)
+
+I built [30 interactive lessons](https://visual-learning-eight.vercel.app/system-design) on topics from DNS to database replication. As you step through a diagram, the visualizer highlights the [corresponding line of pseudocode](https://github.com/ronak-kumar-sing/visual-learning/blob/main/lib/system-design/lessons/reliability/idempotency.ts).
 
 <details>
-<summary><strong>How I built these projects</strong></summary>
+<summary><em>What happens if you tap “Pay” twice?</em></summary>
 
-- **System Design Visualizer** uses one set of [lesson steps](https://github.com/ronak-kumar-sing/visual-learning/blob/main/lib/system-design/lessons/reliability/idempotency.ts) to drive the diagram, narration and highlighted pseudocode.
-- **Student Nest** lets students contact owners directly. The [room map](https://github.com/ronak-kumar-sing/student-nest-frontend/blob/main/src/components/rooms/room-map.tsx) hides exact addresses until owners share them. There’s also a [mobile app](https://github.com/ronak-kumar-sing/student-nest-mobile).
-- **FreelanceGuard** drafts milestones from client chats and simulates payments. I [tested the AI](https://github.com/ronak-kumar-sing/FreelanceGuard/blob/main/docs/EVALS.md) on sample conversations to see which details it missed.
-- **Make-it** saves the timer’s end time and [recalculates the time left](https://github.com/ronak-kumar-sing/Make-it-app/blob/d7144a600bfd4b71a4e0eb5e23ebee90840172f2/app/screens/TimerScreen.tsx#L206-L235) when you reopen the app.
+A $149 payment succeeds, but your phone loses its connection before the receipt arrives. You tap again.
+
+The app sends the same **idempotency key** with both requests. In the simulator, the server recognises that key and returns the original receipt. You see two requests and one charge.
+
+[Try the payment simulator](https://visual-learning-eight.vercel.app/system-design/reliability-and-traffic/idempotency)
 
 </details>
 
-## What happens if you tap “Pay” twice?
+### [FreelanceGuard](https://github.com/ronak-kumar-sing/FreelanceGuard)
 
-Your $149 payment goes through, but your phone goes offline before the receipt arrives. When you tap again, how can the server tell it’s a retry?
+This prototype uses AI to draft project milestones from client conversations. I [tested the drafts](https://github.com/ronak-kumar-sing/FreelanceGuard/blob/main/docs/EVALS.md) for errors in prices and deadlines. A FastAPI backend records simulated payments in PostgreSQL.
 
-<details>
-<summary><strong>Reveal the answer</strong></summary>
+### [Make-it](https://github.com/ronak-kumar-sing/Make-it-app)
 
-The app assigns each payment a unique ID called an **idempotency key**. It reuses that key on every retry. In my simulator, the server recognizes the key and returns the original receipt. Two requests, one $149 charge.
-
-</details>
-
-[**Try the simulator →**](https://visual-learning-eight.vercel.app/system-design/reliability-and-traffic/idempotency) · [All 30 lessons](https://visual-learning-eight.vercel.app/system-design)
+A study planner built with React Native and Expo. Its [focus timer](https://github.com/ronak-kumar-sing/Make-it-app/blob/d7144a600bfd4b71a4e0eb5e23ebee90840172f2/app/screens/TimerScreen.tsx#L206-L235) saves the end time and recalculates the time remaining when you return to the app.

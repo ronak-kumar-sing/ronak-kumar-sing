@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="194" viewBox="0 0 1120 194" role="img" aria-labelledby="name role">
+  <title id="name">Ronak Kumar Singh</title>
+  <desc id="role">Full-stack developer</desc>
+  <style>
+    svg { color: #997538 }
+    .paper { fill: #fbf8f1 }
+    .ink { fill: #1d2a38 }
+    .title { font: 78px Georgia, 'Times New Roman', serif; letter-spacing: -2px }
+    .role { font: 500 20px Georgia, 'Times New Roman', serif; letter-spacing: 5px }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #c8a66e }
+      .paper { fill: #141b24 }
+      .ink { fill: #f4eee0 }
+    }
+    @media (max-width: 510px) {
+      .role { font-size: 36px; letter-spacing: 3px }
+      .title { font-size: 86px }
+      .rule { display: none }
+    }
+  </style>
+  <defs>
+    <g id="corner" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M15 43H43V15M25 15v40H15M15 25h40V15"/>
+      <path d="m34 29 5 5-5 5-5-5Z" fill="currentColor" stroke="none"/>
+    </g>
+    <g id="sprig" fill="currentColor">
+      <path d="M143 132Q87 117 81 55" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M83 71Q70 55 83 36q9 17 0 35Zm1 13Q62 76 61 57q17 7 23 27Zm5 15Q67 96 61 81q19 1 28 18Zm12 14q-22 3-32-10 20-2 32 10Zm17 11q-20 10-34-1 19-7 34 1Zm18 6q-14 13-30 9 12-10 30-9Z"/>
+      <path d="M85 84q-1-20 17-30-2 19-17 30Zm6 14q-2-16 16-27-4 18-16 27Zm11 13q-6-12 11-29-1 19-11 29Zm15 11q-9-10 4-29 3 16-4 29Zm16 7q-11-9-1-28 5 14 1 28Z"/>
+    </g>
+  </defs>
+  <rect class="paper" width="1120" height="194"/>
+  <g stroke="currentColor" fill="none">
+    <rect x="3" y="3" width="1114" height="188" stroke-width="2"/>
+    <rect x="15" y="15" width="1090" height="164" stroke-width="1.2"/>
+  </g>
+  <use xlink:href="#corner"/>
+  <use xlink:href="#corner" transform="translate(1120 0) scale(-1 1)"/>
+  <use xlink:href="#corner" transform="translate(0 194) scale(1 -1)"/>
+  <use xlink:href="#corner" transform="translate(1120 194) scale(-1 -1)"/>
+  <use xlink:href="#sprig" transform="translate(14 9)"/>
+  <use xlink:href="#sprig" transform="translate(1106 9) scale(-1 1)"/>
+  <g class="ink" text-anchor="middle">
+    <text class="title" x="560" y="99" textLength="665" lengthAdjust="spacingAndGlyphs">Ronak Kumar Singh</text>
+    <text class="role" x="562" y="151">FULL-STACK DEVELOPER</text>
+  </g>
+  <g class="rule" fill="currentColor">
+    <path d="M217 144h137m412 0h137" stroke="currentColor" stroke-width="1.5"/>
+    <path d="m354 139 5 5-5 5-5-5Zm412 0 5 5-5 5-5-5Z"/>
+  </g>
+</svg>
